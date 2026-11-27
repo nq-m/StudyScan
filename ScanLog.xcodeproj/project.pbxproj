@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		AC17608F2FE7920C00B6CE41 /* ScanLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScanLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		75ECA34930BA3CE900403FDF /* ScanLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScanLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,16 +33,8 @@
 			isa = PBXGroup;
 			children = (
 				AC1760912FE7920C00B6CE41 /* ScanLog */,
-				AC1760902FE7920C00B6CE41 /* Products */,
+				75ECA34930BA3CE900403FDF /* ScanLog.app */,
 			);
-			sourceTree = "<group>";
-		};
-		AC1760902FE7920C00B6CE41 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				AC17608F2FE7920C00B6CE41 /* ScanLog.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -67,7 +59,7 @@
 			packageProductDependencies = (
 			);
 			productName = ScanLog;
-			productReference = AC17608F2FE7920C00B6CE41 /* ScanLog.app */;
+			productReference = 75ECA34930BA3CE900403FDF /* ScanLog.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +87,7 @@
 			mainGroup = AC1760862FE7920C00B6CE41;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = AC1760902FE7920C00B6CE41 /* Products */;
+			productRefGroup = AC1760862FE7920C00B6CE41;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
